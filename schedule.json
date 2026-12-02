@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-02 16:59",
+  "generatedAt": "2026-12-02 17:18",
   "count": 229,
   "withCoordinates": 229,
   "skipped": {
@@ -3204,7 +3204,7 @@
    "phone": "041-674-0477",
    "address": "충청남도 태안군 태안읍 동백로 396-118",
    "memo": "여직원과 통화, 무난한 대화흐름 이어짐, 4대보험 가족도 있고 남인 19년 이후 채용한 1년 이상 근무한 4대보험 직원 있다고함/간단접수",
-   "status": "대기",
+   "status": "관리",
    "history": "",
    "lat": 36.747208,
    "lng": 126.316446
