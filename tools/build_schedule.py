@@ -50,14 +50,18 @@ def build_rows(csv_path):
         header = [clean(cell) for cell in next(reader)]
         expected = ["날짜", "DB구분", "미팅 시간", "업장명", "지역",
                     "업장번호 및 대표번호", "업장 주소", "특이사항", "진행상황", "이력등록"]
-        if header[:10] != expected:
+        if header[:10] == expected:
+            offset = 0
+        elif header[:11] == ["접수구분"] + expected:
+            offset = 1
+        else:
             raise SystemExit("예상과 다른 헤더입니다: %r" % (header,))
         items = []
         skipped = {"empty": 0, "unavailable": 0}
         for index, raw in enumerate(reader, start=2):
-            cells = [clean(cell) for cell in raw] + [""] * (10 - len(raw))
-            date_text, db, time_text, name, area = cells[:5]
-            phone, address, memo, status, history = cells[5:10]
+            cells = [clean(cell) for cell in raw] + [""] * (10 + offset - len(raw))
+            date_text, db, time_text, name, area = cells[offset:offset + 5]
+            phone, address, memo, status, history = cells[offset + 5:offset + 10]
             if not name and not address:
                 skipped["empty"] += 1
                 continue
