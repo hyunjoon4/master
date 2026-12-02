@@ -3,12 +3,12 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-01 17:17",
+  "generatedAt": "2026-12-02 10:09",
   "count": 229,
   "withCoordinates": 229,
   "skipped": {
-   "empty": 211,
-   "unavailable": 10
+   "empty": 208,
+   "unavailable": 13
   }
  },
  "items": [
