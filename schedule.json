@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-03 12:21",
+  "generatedAt": "2026-12-03 13:51",
   "count": 229,
   "withCoordinates": 229,
   "skipped": {
@@ -3374,8 +3374,8 @@
    "phone": "041-536-0676",
    "address": "충청남도 아산시 둔포면 해위안길 127",
    "memo": "대표랑 통화, 무난하게 방문에 동의함, 남인 19년 이후 채용한 1년 이상 근무한 4대보험 직원 있다고함/간단접수",
-   "status": "대기",
-   "history": "",
+   "status": "승인/관리",
+   "history": "수수료문제로 고민해보고 결정한다고하심",
    "lat": 36.896895,
    "lng": 127.027434
   },
