@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-04 13:21",
+  "generatedAt": "2026-12-04 13:51",
   "count": 229,
   "withCoordinates": 229,
   "skipped": {
@@ -3459,8 +3459,8 @@
    "phone": "041-632-6989",
    "address": "충청남도 홍성군 홍성읍 조양로144번길 10",
    "memo": "대표랑 통화, 무난한 대화흐름 이어짐, 남인 19년 이후 채용한 1년 이상 근무한 4대보험 직원 있었다고함/간단접수",
-   "status": "대기",
-   "history": "",
+   "status": "관리",
+   "history": "오늘대표있는 날인데 급하게 일이있어 출타 월요일에 다시 연락달라고하심",
    "lat": 36.601322,
    "lng": 126.665513
   },
