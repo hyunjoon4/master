@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-04 14:42",
+  "generatedAt": "2026-12-04 15:09",
   "count": 229,
   "withCoordinates": 229,
   "skipped": {
@@ -3510,8 +3510,8 @@
    "phone": "041-546-6225",
    "address": "충청남도 아산시 음봉면 관용로 243-21",
    "memo": "대표랑 통화, 무난한 대화흐름 이어짐, 4대보험 가족도 있고 남인 19년 이후 채용한 1년 이상 근무한 4대보험 직원 있다고함/간단접수",
-   "status": "대기",
-   "history": "",
+   "status": "거절",
+   "history": "최근에 노무사무실 왔다갔다고하심 아들 근무기간이짧아 얼마안된다고 진행거절",
    "lat": 36.892003,
    "lng": 127.059752
   },
