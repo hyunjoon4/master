@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-04 12:11",
+  "generatedAt": "2026-12-04 13:21",
   "count": 229,
   "withCoordinates": 229,
   "skipped": {
@@ -3425,8 +3425,8 @@
    "phone": "041-631-0026",
    "address": "충청남도 홍성군 금마면 금마로 23-15",
    "memo": "여직원과 통화, 무난하게 방문에 동의함, 남인 19년 이후 채용한 1년 이상 근무한 4대보험 직원 있다고함/간단접수",
-   "status": "대기",
-   "history": "",
+   "status": "거절",
+   "history": "바쁘다고 필요없다고 나가심",
    "lat": 36.613763,
    "lng": 126.708251
   },
