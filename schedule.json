@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-07 14:06",
+  "generatedAt": "2026-12-07 15:02",
   "count": 229,
   "withCoordinates": 229,
   "skipped": {
@@ -3612,7 +3612,7 @@
    "phone": "041-548-8181",
    "address": "충청남도 아산시 시민로 74",
    "memo": "대표랑 통화, 지원금 안 받아도 된다 해서 갚거나 하는 대출 아니고 지원금으로 받는 거라고 안내함, 남인 19년 이후 채용한 1년 이상 근무한 4대보험 직원 있다고 함 / 간단접수",
-   "status": "대기",
+   "status": "계약완료",
    "history": "",
    "lat": 36.75777,
    "lng": 126.990346
