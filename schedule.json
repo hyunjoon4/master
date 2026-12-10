@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-10 14:30",
+  "generatedAt": "2026-12-10 14:41",
   "count": 239,
   "withCoordinates": 239,
   "skipped": {
@@ -3969,8 +3969,8 @@
    "phone": "0507-1331-1380",
    "address": "충청남도 천안시 동남구 풍세면 용정리 468",
    "memo": "대표랑 통화, 무난하게 방문에 동의함, 남인 19년 이후 채용한 1년 이상 근무한 4대보험 직원 있다고함/간단접수",
-   "status": "대기",
-   "history": "",
+   "status": "거절",
+   "history": "조회 거부하심",
    "lat": 36.743382,
    "lng": 127.10771
   },
