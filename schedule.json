@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-10 12:25",
+  "generatedAt": "2026-12-10 14:04",
   "count": 239,
   "withCoordinates": 239,
   "skipped": {
@@ -3918,8 +3918,8 @@
    "phone": "041-418-9678",
    "address": "충청남도 천안시 동남구 풍세면 풍세산단로 233",
    "memo": "남직원과 통화, 대표 없을수도 있다고해서 일단 관리자분과 상담 가능하다고 안내함, 남인 19년 이후 채용한 1년 이상 근무한 4대보험 직원 있다고함/간단접수",
-   "status": "대기",
-   "history": "",
+   "status": "관리",
+   "history": "ara@ara-fa.kr 21일에 다시 연락달라고하심",
    "lat": 36.723049,
    "lng": 127.101159
   },
