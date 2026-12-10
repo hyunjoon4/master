@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-10 14:04",
+  "generatedAt": "2026-12-10 14:30",
   "count": 239,
   "withCoordinates": 239,
   "skipped": {
@@ -3935,8 +3935,8 @@
    "phone": "041-553-3155",
    "address": "충청남도 천안시 동남구 원성동 62-3 1층",
    "memo": "여직원과 통화.무난하게 방문에 동의함.남인 19년 이후 채용한 1년 이상 근무한 4대보험 직원 있다고 함/직원간단접수.",
-   "status": "대기",
-   "history": "",
+   "status": "거절",
+   "history": "오픈한 지 8개월 됐고 가족근로자는 있으나 근무한 지 몇 개월 안 돼 효과 미비",
    "lat": 36.807929,
    "lng": 127.164799
   },
