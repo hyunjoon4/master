@@ -870,6 +870,10 @@ article.card.picked{border-color:#9ad9b5;background:#f6fdf9}
     });
     var markers = [];
     var infoWindow = new maps.InfoWindow({ pixelOffset: new maps.Point(0, -14) });
+    var ro = typeof ResizeObserver === 'function' ? new ResizeObserver(function(){
+      maps.Event.trigger(view, 'resize');
+    }) : null;
+    if (ro) ro.observe(container);
     return {
       name: 'naver',
       setMarkers: function(entries){
@@ -910,7 +914,10 @@ article.card.picked{border-color:#9ad9b5;background:#f6fdf9}
         view.fitBounds(bounds, { top: 45, right: 45, bottom: 45, left: 45 });
         if (view.getZoom() > 16) view.setZoom(16);
       },
-      invalidate: function(){ view.refresh(); }
+      invalidate: function(){
+        maps.Event.trigger(view, 'resize');
+        view.refresh();
+      }
     };
   }
 
