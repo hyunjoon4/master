@@ -3,9 +3,9 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-14 15:12",
-  "count": 257,
-  "withCoordinates": 257,
+  "generatedAt": "2026-12-14 15:18",
+  "count": 256,
+  "withCoordinates": 256,
   "skipped": {
    "empty": 180,
    "unavailable": 13
@@ -4364,23 +4364,6 @@
    "history": "",
    "lat": 36.91313,
    "lng": 127.212174
-  },
-  {
-   "id": "r257",
-   "row": 278,
-   "date": "2026-12-14",
-   "dateLabel": "12월 14일",
-   "time": "오후중",
-   "db": "특관자경정",
-   "name": "디지털프라자(주)",
-   "area": "충남천안시",
-   "phone": "041-563-8949",
-   "address": "충청남도 천안시 서북구 동서대로 112",
-   "memo": "특관인 있음",
-   "status": "관리",
-   "history": "직접 방문, 특관인 있음",
-   "lat": 36.825842,
-   "lng": 127.135554
   }
  ]
 }
