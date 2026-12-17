@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-17 13:12",
+  "generatedAt": "2026-12-17 13:17",
   "count": 278,
   "withCoordinates": 278,
   "skipped": {
@@ -4360,8 +4360,8 @@
    "phone": "042-822-5032",
    "address": "대전광역시 유성구 구암동 586-1 1층",
    "memo": "대표 접수/경정 간단접수",
-   "status": "대기",
-   "history": "",
+   "status": "조회완료거절",
+   "history": "기경정 한도없음",
    "lat": 36.356252,
    "lng": 127.331638
   },
