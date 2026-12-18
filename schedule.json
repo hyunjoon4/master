@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-18 11:36",
+  "generatedAt": "2026-12-18 11:40",
   "count": 283,
   "withCoordinates": 283,
   "skipped": {
@@ -4479,8 +4479,8 @@
    "phone": "042-541-3801",
    "address": "대전광역시 유성구 원내동 801 관저가구단지 1층 114호",
    "memo": "남직원과 통화. 무난하게 방문에 동의함. 남인 19년 이후 채용한 1년 이상 근무한 4대보험 직원 있다고 함/직원간단접수",
-   "status": "대기",
-   "history": "",
+   "status": "관리",
+   "history": "대표 부재, 12월 21일 재연락 예정",
    "lat": 36.301278,
    "lng": 127.326252
   },
