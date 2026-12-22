@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-21 16:51",
+  "generatedAt": "2026-12-22 09:35",
   "count": 297,
   "withCoordinates": 297,
   "skipped": {
@@ -4659,7 +4659,7 @@
    "row": 295,
    "date": "2026-12-22",
    "dateLabel": "12월 22일",
-   "time": "오전9시~9시30분",
+   "time": "오후2시",
    "db": "경정",
    "name": "캐나다문화어학원",
    "area": "대전유성구",
