@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-22 11:17",
+  "generatedAt": "2026-12-22 11:40",
   "count": 297,
   "withCoordinates": 297,
   "skipped": {
@@ -4683,8 +4683,8 @@
    "phone": "042-254-2070",
    "address": "대전광역시 유성구 봉명동 469-46 유성자이아파트 상가 2층 207, 208호",
    "memo": "대표랑 통화, 내용에 큰 관심은 없어보이지만 질문에 대답은 다 함, 대표의 배우자가 고용산재 보험 가입했고 최근 3년동안 고용산재 보험료 납부했다고함/특관자간단접수",
-   "status": "대기",
-   "history": "",
+   "status": "거절",
+   "history": "배우자 고용산재 가입안되있다고 하심",
    "lat": 36.355756,
    "lng": 127.337136
   },
