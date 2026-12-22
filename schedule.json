@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-22 09:35",
+  "generatedAt": "2026-12-22 11:17",
   "count": 297,
   "withCoordinates": 297,
   "skipped": {
@@ -4717,8 +4717,8 @@
    "phone": "042-825-1528",
    "address": "대전광역시 유성구 지족동 905-3 드래곤랜드 1층 103, 104호",
    "memo": "대표랑 통화. 무난하게 방문에 동의함. 남인 19년 이후 채용한 1년 이상 근무한 4대보험 직원 있다고 함/간단접수",
-   "status": "대기",
-   "history": "",
+   "status": "조회 거부",
+   "history": "가족 근로자 있으나 고용·산재 미가입, 조회 거절하심",
    "lat": 36.37294,
    "lng": 127.318415
   },
