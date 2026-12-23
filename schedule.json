@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-23 18:21",
+  "generatedAt": "2026-12-24 08:10",
   "count": 302,
   "withCoordinates": 302,
   "skipped": {
@@ -4785,8 +4785,8 @@
    "phone": "070-4833-1705",
    "address": "대전광역시 유성구 도룡동 4-8 스마트리치오피스텔 102동 1층 120호",
    "memo": "대표님과 통화. 무난하게 방문에 동의함.남인 19년 이후 채용한 1년 이상 근무한 4대보험 직원 있다고 함/간단접수",
-   "status": "승인/관리",
-   "history": "",
+   "status": "승인/진행거절",
+   "history": "아빠가세무사라 아빠한테 진행한다고하심",
    "lat": 36.376013,
    "lng": 127.393989
   },
