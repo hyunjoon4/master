@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-22 18:10",
+  "generatedAt": "2026-12-23 11:41",
   "count": 302,
   "withCoordinates": 302,
   "skipped": {
@@ -4749,10 +4749,10 @@
    "name": "디오토카",
    "area": "대전유성구",
    "phone": "042-359-9209",
-   "address": "대전광역시 유성구 복용동 236",
+   "address": "대전광역시 유성구 복용동 236)",
    "memo": "대표랑 통화, 무난한 대화흐름 이어짐, 남인 19년 이후 채용한 1년 이상 근무한 4대보험 직원 있었다고함/간단접수",
-   "status": "대기",
-   "history": "",
+   "status": "거절",
+   "history": "직원도없고 필요없다고하심",
    "lat": 36.338292,
    "lng": 127.320254
   },
