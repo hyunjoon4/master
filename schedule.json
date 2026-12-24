@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-24 13:55",
+  "generatedAt": "2026-12-24 16:11",
   "count": 302,
   "withCoordinates": 302,
   "skipped": {
@@ -4921,8 +4921,8 @@
    "phone": "042-862-3700",
    "address": "대전광역시 유성구 신성동 210-23 1층",
    "memo": "대표랑 통화. 무난하게 방문에 동의함. 남인 19년 이후 채용한 1년 이상 근무한 4대보험 직원이 있었다고 함/간단접수",
-   "status": "대기",
-   "history": "",
+   "status": "거절",
+   "history": "1년미만사업장 직원중가족은없으심 조회거절하심",
    "lat": 36.387363,
    "lng": 127.350635
   },
