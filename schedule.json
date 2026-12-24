@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-24 11:59",
+  "generatedAt": "2026-12-24 13:55",
   "count": 302,
   "withCoordinates": 302,
   "skipped": {
@@ -4904,8 +4904,8 @@
    "phone": "042-824-4541",
    "address": "대전광역시 유성구 장대동 354-5 1층",
    "memo": "대표님 딸과 통화 옆에서 대표님이 대답해주심.오후2시를 원하심.가족인 배우자가고용.산재보험 가입되어있다고 하심. 1년이상 고용산재보험료납부했다고함/ 특관자 간단접수.",
-   "status": "대기",
-   "history": "",
+   "status": "거절",
+   "history": "직원은 남편밖에 없는데 건강보험만 넣고 다른 건 안 넣고 있다고 하심. 딸은 미가입. 조회 거부하심",
    "lat": 36.360582,
    "lng": 127.337856
   },
