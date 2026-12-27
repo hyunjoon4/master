@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-24 16:31",
+  "generatedAt": "2026-12-27 22:11",
   "count": 306,
   "withCoordinates": 306,
   "skipped": {
@@ -4938,8 +4938,8 @@
    "phone": "042-825-8591",
    "address": "대전광역시 유성구 반석동 646-3 반석코아 1층 101호",
    "memo": "남직원과 통화.대표님이 오후5시에 방문하신다고 5시 방문요청하심.무난하게 방문에 동의함.남인 19년 이후 채용한 1년 이상 근무한 4대보험 직원 있다고 함/직원간단접수.",
-   "status": "대기",
-   "history": "",
+   "status": "거절",
+   "history": "직원이 없다고 하심 알바만고용중이라고 조회거절하심",
    "lat": 36.390838,
    "lng": 127.312253
   },
