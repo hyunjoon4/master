@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-28 15:15",
+  "generatedAt": "2026-12-28 15:31",
   "count": 306,
   "withCoordinates": 306,
   "skipped": {
@@ -5040,8 +5040,8 @@
    "phone": "042-822-9399",
    "address": "대전광역시 유성구 죽동 699-9 1층",
    "memo": "대표랑 통화. 무난하게 방문에 동의함. 가족이 고용.산재보험 가입했고 최근 1년이상 고용,산재보험료 납부했다고함/특수관계인 간단접수",
-   "status": "대기",
-   "history": "",
+   "status": "거절",
+   "history": "삼촌이 세무사라 거기서 알아서 다 한다고 하심. 엄마 고용산재 빠져있음",
    "lat": 36.369308,
    "lng": 127.336943
   },
