@@ -3,7 +3,7 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2026-12-29 16:40",
+  "generatedAt": "2026-12-29 16:50",
   "count": 314,
   "withCoordinates": 314,
   "skipped": {
@@ -5137,15 +5137,15 @@
    "dateLabel": "12월 29일",
    "time": "오후중",
    "db": "경정",
-   "name": "에이치에뜨르",
+   "name": "에이치에뜨레",
    "area": "대전유성구",
    "phone": "042-822-0309",
-   "address": "대전광역시 유성구 반석동 634-2",
+   "address": "대전광역시 유성구 반석동로40번길 54-22",
    "memo": "직원과 통화.무난하게 방문에 동의함.남인 19년 이후 채용한 1년 이상 근무한 4대보험 직원 있다고 함/직원간단접수.",
-   "status": "대기",
-   "history": "",
-   "lat": 36.392365,
-   "lng": 127.312664
+   "status": "관리",
+   "history": "내일오전에 와달라고하심",
+   "lat": 36.390747,
+   "lng": 127.313749
   },
   {
    "id": "r303",
