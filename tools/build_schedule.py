@@ -17,27 +17,41 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 
-YEAR = 2026
+# 시트 첫 날짜 행('9월 17일')의 연도. 시트는 아래로 행이 추가되기만 하므로 기준 연도는 이 값 그대로 둔다.
+BASE_YEAR = 2026
 KST = timezone(timedelta(hours=9))
 SPREADSHEET_ID = "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ"
 SPREADSHEET_TITLE = "디앤씨 영업부 박현준 차장 스케줄 및 이력등록"
 
 DATE_PATTERNS = [
-    re.compile(r"^(?:\d{4}\s*년\s*)?(\d{1,2})\s*월\s*(\d{1,2})\s*일$"),
-    re.compile(r"^(?:\d{4}\s*[.\-/]\s*)?(\d{1,2})\s*[.\-/]\s*(\d{1,2})\s*\.?$"),
+    re.compile(r"^(?:(\d{4})\s*년\s*)?(\d{1,2})\s*월\s*(\d{1,2})\s*일$"),
+    re.compile(r"^(?:(\d{4})\s*[.\-/]\s*)?(\d{1,2})\s*[.\-/]\s*(\d{1,2})\s*\.?$"),
 ]
 SKIP_WORDS = ("소화 불가", "소화불가", "불가")
+# 연도 없는 날짜가 연말(예: 12월) 뒤에 새해(예: 1월)로 넘어가면 연도를 +1 한다.
+# 같은 해 안의 단순 역행(예: 12월 행 뒤에 늦게 추가된 11월 행)은 연도를 바꾸지 않는다.
+ROLLOVER_MIN_MONTH_DROP = 6
 
 
-def parse_date(text):
-    """'11월 20일' / '11월20일' / '2026. 11. 12' -> '2026-11-20' (연도 없으면 YEAR)."""
+def parse_date_parts(text):
+    """'11월 20일' / '11월20일' / '2026. 11. 12' -> (명시 연도 또는 None, 월, 일)."""
     for pattern in DATE_PATTERNS:
         match = pattern.match(text)
         if match:
-            month, day = int(match.group(1)), int(match.group(2))
+            year = int(match.group(1)) if match.group(1) else None
+            month, day = int(match.group(2)), int(match.group(3))
             if 1 <= month <= 12 and 1 <= day <= 31:
-                return "%04d-%02d-%02d" % (YEAR, month, day)
-    return ""
+                return year, month, day
+    return None
+
+
+def parse_date(text, year=BASE_YEAR):
+    """'11월 20일' / '11월20일' / '2026. 11. 12' -> '2026-11-20' (연도 없으면 year)."""
+    parts = parse_date_parts(text)
+    if not parts:
+        return ""
+    explicit_year, month, day = parts
+    return "%04d-%02d-%02d" % (explicit_year or year, month, day)
 
 
 def clean(value):
@@ -58,6 +72,9 @@ def build_rows(csv_path):
             raise SystemExit("예상과 다른 헤더입니다: %r" % (header,))
         items = []
         skipped = {"empty": 0, "unavailable": 0}
+        # 연도 없는 날짜는 행 순서대로 이어 가며 새해 넘김(월이 크게 줄어들 때)에 연도를 +1 한다.
+        current_year = BASE_YEAR
+        previous_month = None
         for index, raw in enumerate(reader, start=2):
             cells = [clean(cell) for cell in raw] + [""] * (10 + offset - len(raw))
             date_text, db, time_text, name, area = cells[offset:offset + 5]
@@ -68,7 +85,18 @@ def build_rows(csv_path):
             if any(word in name or word in area or word in date_text for word in SKIP_WORDS):
                 skipped["unavailable"] += 1
                 continue
-            date = parse_date(date_text)
+            parts = parse_date_parts(date_text)
+            if parts:
+                explicit_year, month, day = parts
+                if explicit_year:
+                    current_year = explicit_year
+                elif (previous_month is not None
+                      and previous_month - month >= ROLLOVER_MIN_MONTH_DROP):
+                    current_year += 1
+                date = "%04d-%02d-%02d" % (current_year, month, day)
+                previous_month = month
+            else:
+                date = ""
             items.append({
                 "id": "r%03d" % (len(items) + 1),
                 "row": index,

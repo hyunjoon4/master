@@ -345,16 +345,21 @@ article.card.picked{border-color:#9ad9b5;background:#f6fdf9}
   function read(key){ try { return localStorage.getItem(key); } catch (error) { return null; } }
 
   /* ── 날짜 해석 ─────────────────────────────────────── */
-  function parseDateText(text){
+  function dateParts(text){
     var raw = String(text == null ? '' : text).trim();
-    if (!raw) return '';
+    if (!raw) return null;
     var match = raw.match(/^(\d{4})\s*[.\-\/년]\s*(\d{1,2})\s*[.\-\/월]\s*(\d{1,2})/);
-    if (match) return safeDate(+match[1], +match[2], +match[3]);
+    if (match) return { year: +match[1], month: +match[2], day: +match[3] };
     match = raw.match(/^(\d{1,2})\s*월\s*(\d{1,2})\s*일/);
-    if (match) return safeDate(new Date().getFullYear(), +match[1], +match[2]);
+    if (match) return { year: null, month: +match[1], day: +match[2] };
     match = raw.match(/^(\d{1,2})\s*[.\-\/]\s*(\d{1,2})\s*\.?$/);
-    if (match) return safeDate(new Date().getFullYear(), +match[1], +match[2]);
-    return '';
+    if (match) return { year: null, month: +match[1], day: +match[2] };
+    return null;
+  }
+  function parseDateText(text, fallbackYear){
+    var parsed = dateParts(text);
+    if (!parsed) return '';
+    return safeDate(parsed.year || fallbackYear || new Date().getFullYear(), parsed.month, parsed.day);
   }
   function safeDate(year, month, day){
     if (!(month >= 1 && month <= 12 && day >= 1 && day <= 31)) return '';
@@ -479,6 +484,19 @@ article.card.picked{border-color:#9ad9b5;background:#f6fdf9}
       map.push(CSV_FIELDS[header[h]] || CSV_FIELDS[header[h].replace(/[()]/g, '')] || '');
     }
     var rows = [];
+    /* 연도 없는 날짜('1월 4일')는 시트 행 순서를 따라가며 연도를 정한다.
+       기준 연도는 CSV 안의 명시 연도 행('2026. 11. 12')에서 잡고,
+       그런 행이 없으면 올해로 둔다. 연말(12월) 뒤 새해(1월)로 넘어가면 +1. */
+    var csvYear = null;
+    var csvPrevMonth = null;
+    for (var b = headerIndex + 1; b < table.length && csvYear === null; b++) {
+      for (var k = 0; k < map.length; k++) {
+        if (map[k] !== 'dateText') continue;
+        var probe = dateParts(String(table[b][k] == null ? '' : table[b][k]).trim());
+        if (probe && probe.year) csvYear = probe.year;
+      }
+    }
+    if (csvYear === null) csvYear = new Date().getFullYear();
     for (var r = headerIndex + 1; r < table.length; r++) {
       var cells = table[r];
       var item = {};
@@ -493,7 +511,15 @@ article.card.picked{border-color:#9ad9b5;background:#f6fdf9}
       if (!any) continue;
       if (String(item.name || '').indexOf('소화 불가') >= 0) continue;
       if (!item.name && !item.address) continue;
-      item.date = parseDateText(item.dateText);
+      var csvParts = dateParts(item.dateText);
+      if (csvParts) {
+        if (csvParts.year) csvYear = csvParts.year;
+        else if (csvPrevMonth !== null && csvPrevMonth - csvParts.month >= 6) csvYear += 1;
+        item.date = safeDate(csvYear, csvParts.month, csvParts.day);
+        csvPrevMonth = csvParts.month;
+      } else {
+        item.date = '';
+      }
       item.id = 'csv' + (rows.length + 1);
       rows.push(item);
     }
