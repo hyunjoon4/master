@@ -3,9 +3,9 @@
   "source": "디앤씨 영업부 박현준 차장 스케줄 및 이력등록",
   "spreadsheetId": "1MaoyT00LPV5iQmlJYvMn8X8ynyYe4GZu50xVP5u5ArQ",
   "csv": "schedule.csv",
-  "generatedAt": "2027-01-02 16:50",
-  "count": 332,
-  "withCoordinates": 332,
+  "generatedAt": "2027-01-02 16:59",
+  "count": 333,
+  "withCoordinates": 333,
   "skipped": {
    "empty": 144,
    "unavailable": 14
@@ -5611,6 +5611,23 @@
    "row": 352,
    "date": "2027-01-08",
    "dateLabel": "1월 8일",
+   "time": "오전10시",
+   "db": "경정",
+   "name": "메가MGC커피 대전유성푸르지오점",
+   "area": "대전유성구",
+   "phone": "042-721-6931",
+   "address": "대전광역시 유성구 봉명동 536-8",
+   "memo": "오전10시 전후 내방 / 점장님과 통화. 재콜로 접수. 무난하게 방문에 동의함. 남인 19년 이후 채용한 1년 이상 근무한 4대보험 직원 있다고 함/간단접수.",
+   "status": "대기",
+   "history": "",
+   "lat": 36.355793,
+   "lng": 127.342776
+  },
+  {
+   "id": "r331",
+   "row": 353,
+   "date": "2027-01-08",
+   "dateLabel": "1월 8일",
    "time": "오후중",
    "db": "경정",
    "name": "오송가든한방백숙",
@@ -5624,8 +5641,8 @@
    "lng": 127.38348
   },
   {
-   "id": "r331",
-   "row": 353,
+   "id": "r332",
+   "row": 354,
    "date": "2027-01-08",
    "dateLabel": "1월 8일",
    "time": "오후중",
@@ -5641,8 +5658,8 @@
    "lng": 127.318887
   },
   {
-   "id": "r332",
-   "row": 354,
+   "id": "r333",
+   "row": 355,
    "date": "2027-01-08",
    "dateLabel": "1월 8일",
    "time": "오후중",
